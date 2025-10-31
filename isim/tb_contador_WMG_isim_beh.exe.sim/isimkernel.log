@@ -1,0 +1,29 @@
+Command line:
+   tb_contador_WMG_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  36045
+
+Fri Oct 31 01:03:19 2025
+
+
+ Elaboration Time: 0.04 sec
+
+ Current Memory Usage: 215.38 Meg
+
+ Total Signals          : 10
+ Total Nets             : 5
+ Total Signal Drivers   : 4
+ Total Blocks           : 4
+ Total Primitive Blocks : 3
+ Total Processes        : 3
+ Total Traceable Variables  : 13
+ Total Scalar Nets and Variables : 488
+Total Line Count : 22
+
+ Total Simulation Time: 0.12 sec
+
+ Current Memory Usage: 292.979 Meg
+
+Fri Oct 31 01:11:05 2025
+

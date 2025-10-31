@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/contador_WMG/tb_contador_WMG_isim_beh.exe" -prj "/home/ise/contador_WMG/tb_contador_WMG_beh.prj" "work.tb_contador_WMG" 
